@@ -1,0 +1,8 @@
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+
+# Local editor state
+.idea/
+*.swp
+*.swo

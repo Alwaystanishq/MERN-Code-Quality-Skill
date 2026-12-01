@@ -1,0 +1,7 @@
+interface:
+  display_name: "MERN Code Quality"
+  short_description: "Build and review secure MERN applications"
+  default_prompt: "Use $mern-code-quality to implement or review this MERN change."
+
+policy:
+  allow_implicit_invocation: true
